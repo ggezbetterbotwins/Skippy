@@ -8,6 +8,10 @@ Voice, video, screen sharing, text and photos with no Skippy account. Choose **G
 
 - Attach a GIF, MP4 or WebM, play it inline, browse Media or save a local copy. Large attachments travel in paced encrypted chunks. All peers must update to 0.8.0 before connecting.
 
+<img width="1152" height="778" alt="image" src="https://github.com/user-attachments/assets/77a113fd-cbfe-4e82-9f6c-e1b2da66ec50" />
+<img width="1149" height="780" alt="image" src="https://github.com/user-attachments/assets/ab31fae8-05c6-4a94-957b-32416bdb9f70" />
+
+
 ## Existing features
 
 - Windows and Linux x64 share the same room protocol, camera controls and screen picker.
