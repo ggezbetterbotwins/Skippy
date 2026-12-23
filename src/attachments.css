@@ -1,0 +1,26 @@
+.attachment{display:flex;flex-direction:column;max-width:100%;width:fit-content;margin-top:8px;min-width:min(210px,100%);overflow:hidden;background:var(--soft);border:1px solid var(--line);border-radius:13px}
+.attachment video{display:block;width:min(385px,100%);max-height:300px;background:#19192b;align-self:start}
+.attachment .picture{margin:0;border-radius:0;align-self:center}
+.mediaMeta,.pendingFile,.transferNote,.mediaError{display:flex;align-items:center;gap:10px}
+.mediaMeta{padding:7px 10px;font-size:11px;color:#625f7d;gap:8px;flex-wrap:wrap}
+.mediaMeta span{margin-right:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mediaMeta button,.showGif{color:var(--purple);gap:4px;padding:3px}
+.mediaMeta svg,.transferNote svg{width:15px;height:15px}
+.mediaMeta button:hover{background:#e5ddff}
+.showGif,.mediaError{min-height:84px;justify-content:center}
+.attachment small[role=alert],.mediaError{font-size:12px;padding:8px;color:#923655}
+.pendingFile{padding:9px 10px;border-radius:12px;background:var(--soft);margin-bottom:7px}
+.pendingFile img,.pendingFile video{border-radius:8px;width:40%;height:100px;object-fit:contain;background:#151526}
+.pendingFile div{min-width:0;flex:1}
+.pendingFile b{font-size:12px}
+.pendingFile small{display:block;line-height:1.45;margin-top:4px;color:#655f79}
+.pendingFile .icon{flex-shrink:0;align-self:flex-start}
+.transferNote{padding:7px 18px;font-size:12px;color:#5843ac;background:#f2effe}
+.gallery:has(.attachment){grid-template-columns:repeat(auto-fill,minmax(min(245px,100%),1fr));align-content:start;align-items:start}
+.gallery .attachment{width:100%;margin:0;min-width:0}
+.gallery .attachment .picture,.gallery .attachment video{width:100%;height:185px;aspect-ratio:auto}
+.gallery .attachment .picture{background:#e9e9f2}
+.gallery .attachment img{object-fit:contain}
+.chat.fileDrag{outline:3px dashed var(--purple);outline-offset:-10px;background:#f5f2ff}
+.chat .composer{flex-shrink:0}
+@media(max-height:740px){.pendingFile video,.pendingFile img{height:74px}}

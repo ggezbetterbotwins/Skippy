@@ -1,0 +1,6 @@
+.tools/
+node_modules/
+dist/
+release/
+*.log
+.checks/
