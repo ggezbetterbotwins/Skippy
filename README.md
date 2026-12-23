@@ -184,3 +184,5 @@ Use Node.js 24 LTS on Windows x64 or Linux x64. On Linux, ensure the bundled Tor
 - `npm run pack` produces the Windows folder and ZIP under `release/0.8.0/`. Package from a clean directory. UI and runtime license files are included.
 
 These checks do not constitute a penetration test, DDoS simulation, formal protocol verification, compliance certification or independent audit.
+
+Copyright (C) 2026 @ggezbetterbotwins — Licensed under the GNU AGPLv3.
